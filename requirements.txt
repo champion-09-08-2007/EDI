@@ -1,0 +1,7 @@
+requests
+skyfield
+numpy
+pandas
+plotly
+scikit-learn
+lightkurve
